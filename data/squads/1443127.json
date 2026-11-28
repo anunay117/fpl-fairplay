@@ -5,7 +5,7 @@
   "teamName": "euceladus",
   "gwPoints": 26,
   "totalPoints": 703,
-  "overallRank": 755032,
+  "overallRank": 755031,
   "activeChip": null,
   "picks": [
     {
@@ -126,7 +126,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "IPS (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Haaland",
@@ -186,7 +186,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "AVL (H)"
+      "fixtureLabel": null
     }
   ]
 }
