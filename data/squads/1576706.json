@@ -3,9 +3,9 @@
   "gw": 12,
   "managerName": "Awanish Gaurav",
   "teamName": "FPL AGing",
-  "gwPoints": 33,
-  "totalPoints": 640,
-  "overallRank": 4262150,
+  "gwPoints": 35,
+  "totalPoints": 642,
+  "overallRank": 4128072,
   "activeChip": null,
   "picks": [
     {
@@ -40,8 +40,8 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 2,
-      "rawPoints": 2,
+      "eventPoints": 4,
+      "rawPoints": 4,
       "fixtureLabel": null
     },
     {
@@ -185,7 +185,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 6,
+      "rawPoints": 1,
       "fixtureLabel": null
     }
   ]
