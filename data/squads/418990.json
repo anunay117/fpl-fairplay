@@ -5,7 +5,7 @@
   "teamName": "Scouser XI",
   "gwPoints": 0,
   "totalPoints": 763,
-  "overallRank": 377885,
+  "overallRank": 380221,
   "activeChip": null,
   "picks": [
     {
@@ -185,8 +185,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "COV (A)"
+      "rawPoints": 1,
+      "fixtureLabel": null
     }
   ]
 }
