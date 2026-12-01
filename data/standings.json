@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:31:13.130Z",
+  "updatedAt": "2026-12-01T22:40:51.274Z",
   "classicLeague": {
     "leagueName": "FPL Fairlplay League 26-27",
     "managers": [
@@ -1877,6 +1877,18 @@
       "status": "in_progress",
       "leaderboard": [
         {
+          "entryId": 5165386,
+          "managerName": "Himanshu Rajawat",
+          "teamName": "WhatATeam!",
+          "points": 9
+        },
+        {
+          "entryId": 8291382,
+          "managerName": "Ash Kallen",
+          "teamName": "Not Too Xabi",
+          "points": 8
+        },
+        {
           "entryId": 494423,
           "managerName": "Arka Ghosh",
           "teamName": "BrunoDosTres",
@@ -1886,12 +1898,6 @@
           "entryId": 49714,
           "managerName": "Prince Srivastava",
           "teamName": "Why always me?",
-          "points": 0
-        },
-        {
-          "entryId": 5165386,
-          "managerName": "Himanshu Rajawat",
-          "teamName": "WhatATeam!",
           "points": 0
         },
         {
@@ -1997,12 +2003,6 @@
           "points": 0
         },
         {
-          "entryId": 8291382,
-          "managerName": "Ash Kallen",
-          "teamName": "Not Too Xabi",
-          "points": 0
-        },
-        {
           "entryId": 2089714,
           "managerName": "Manjot Singh",
           "teamName": "YFC Joga Bonito XI",
@@ -2027,7 +2027,14 @@
           "points": 0
         }
       ],
-      "winners": []
+      "winners": [
+        {
+          "entryId": 5165386,
+          "managerName": "Himanshu Rajawat",
+          "teamName": "WhatATeam!",
+          "points": 9
+        }
+      ]
     }
   ]
 }
