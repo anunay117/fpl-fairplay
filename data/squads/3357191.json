@@ -5,7 +5,7 @@
   "teamName": "Berlin Ballers",
   "gwPoints": 53,
   "totalPoints": 842,
-  "overallRank": 302723,
+  "overallRank": 302673,
   "activeChip": "freehit",
   "picks": [
     {
@@ -90,7 +90,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "BHA (H)"
+      "fixtureLabel": null
     },
     {
       "name": "Tavernier",

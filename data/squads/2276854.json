@@ -5,7 +5,7 @@
   "teamName": "Reece's Pieces",
   "gwPoints": 40,
   "totalPoints": 827,
-  "overallRank": 496342,
+  "overallRank": 496264,
   "activeChip": null,
   "picks": [
     {
@@ -42,7 +42,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "NFO (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Calafiori",
@@ -162,7 +162,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "NFO (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Van Hecke",
