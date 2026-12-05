@@ -5,7 +5,7 @@
   "teamName": "Berlin Ballers",
   "gwPoints": 0,
   "totalPoints": 789,
-  "overallRank": 818059,
+  "overallRank": 858945,
   "activeChip": "freehit",
   "picks": [
     {
@@ -161,8 +161,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "CHE (A)"
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Emegha",
@@ -174,7 +174,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "LIV (H)"
+      "fixtureLabel": null
     },
     {
       "name": "Giles",
