@@ -5,7 +5,7 @@
   "teamName": "Why always you?",
   "gwPoints": 32,
   "totalPoints": 786,
-  "overallRank": 1789411,
+  "overallRank": 1789410,
   "activeChip": null,
   "picks": [
     {
@@ -54,7 +54,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "BRE (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Manzambi",
@@ -138,7 +138,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "BRE (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Verbruggen",

@@ -5,7 +5,7 @@
   "teamName": "Champions XI",
   "gwPoints": 24,
   "totalPoints": 774,
-  "overallRank": 2241855,
+  "overallRank": 2241854,
   "activeChip": null,
   "picks": [
     {
@@ -138,7 +138,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "BRE (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Kinsky",
@@ -174,7 +174,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "MCI (H)"
+      "fixtureLabel": null
     },
     {
       "name": "Egan",
