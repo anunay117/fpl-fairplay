@@ -5,7 +5,7 @@
   "teamName": "Godspeed Gunners",
   "gwPoints": 9,
   "totalPoints": 802,
-  "overallRank": 2313705,
+  "overallRank": 2313702,
   "activeChip": null,
   "picks": [
     {
@@ -126,7 +126,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "CHE (H)"
+      "fixtureLabel": null
     },
     {
       "name": "N.Jackson",
@@ -174,7 +174,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "CHE (H)"
+      "fixtureLabel": null
     },
     {
       "name": "Silva",
