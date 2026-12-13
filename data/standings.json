@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:31:07.177Z",
+  "updatedAt": "2026-12-13T19:40:49.803Z",
   "classicLeague": {
     "leagueName": "FPL Fairlplay League 26-27",
     "managers": [
@@ -16,22 +16,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 5941
+        "overallRank": 5908
       },
       {
         "rank": 2,
         "managerName": "Ibrahim Ilmi",
         "teamName": "Absolute Wirtz",
         "entryId": 156976,
-        "totalPoints": 954,
-        "gwPoints": 65,
+        "totalPoints": 953,
+        "gwPoints": 64,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 113165
+        "overallRank": 118850
       },
       {
         "rank": 3,
@@ -46,7 +46,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 158732
+        "overallRank": 159224
       },
       {
         "rank": 4,
@@ -61,22 +61,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 307573
+        "overallRank": 308720
       },
       {
         "rank": 5,
         "managerName": "Mayank Sharma",
         "teamName": "euceladus",
         "entryId": 1443127,
-        "totalPoints": 925,
-        "gwPoints": 70,
+        "totalPoints": 924,
+        "gwPoints": 69,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 4,
-        "overallRank": 363131
+        "overallRank": 377083
       },
       {
         "rank": 6,
@@ -91,7 +91,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 412411
+        "overallRank": 414070
       },
       {
         "rank": 7,
@@ -106,7 +106,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 428480
+        "overallRank": 430254
       },
       {
         "rank": 8,
@@ -121,7 +121,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 3,
-        "overallRank": 477198
+        "overallRank": 479128
       },
       {
         "rank": 9,
@@ -136,7 +136,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 494851
+        "overallRank": 496818
       },
       {
         "rank": 10,
@@ -151,7 +151,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 608049
+        "overallRank": 610440
       },
       {
         "rank": 10,
@@ -166,7 +166,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -4,
-        "overallRank": 611492
+        "overallRank": 610440
       },
       {
         "rank": 12,
@@ -181,7 +181,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 3,
-        "overallRank": 916220
+        "overallRank": 919393
       },
       {
         "rank": 13,
@@ -196,10 +196,25 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1149411
+        "overallRank": 1152781
       },
       {
         "rank": 14,
+        "managerName": "Rudra Manoj Joshi",
+        "teamName": "Reece's Pieces",
+        "entryId": 2276854,
+        "totalPoints": 872,
+        "gwPoints": 28,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": -2,
+        "overallRank": 1480648
+      },
+      {
+        "rank": 15,
         "managerName": "Vikramjeet Singh",
         "teamName": "MultaniFC",
         "entryId": 2347093,
@@ -210,23 +225,8 @@
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 2,
-        "overallRank": 1612755
-      },
-      {
-        "rank": 15,
-        "managerName": "Rudra Manoj Joshi",
-        "teamName": "Reece's Pieces",
-        "entryId": 2276854,
-        "totalPoints": 867,
-        "gwPoints": 23,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": -3,
-        "overallRank": 1635188
+        "rankChange": 1,
+        "overallRank": 1616417
       },
       {
         "rank": 16,
@@ -241,7 +241,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 1700579
+        "overallRank": 1704101
       },
       {
         "rank": 17,
@@ -256,7 +256,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 2078829
+        "overallRank": 2082042
       },
       {
         "rank": 18,
@@ -271,7 +271,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 3,
-        "overallRank": 2361691
+        "overallRank": 2364374
       },
       {
         "rank": 19,
@@ -286,7 +286,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2400138
+        "overallRank": 2402771
       },
       {
         "rank": 20,
@@ -301,7 +301,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2943471
+        "overallRank": 2945252
       },
       {
         "rank": 21,
@@ -316,7 +316,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 2946175
+        "overallRank": 2947957
       },
       {
         "rank": 22,
@@ -331,7 +331,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 3465360
+        "overallRank": 3465547
       },
       {
         "rank": 23,
@@ -346,7 +346,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -3,
-        "overallRank": 3482195
+        "overallRank": 3482363
       },
       {
         "rank": 24,
@@ -361,7 +361,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 4075064
+        "overallRank": 4073032
       },
       {
         "rank": 25,
@@ -376,7 +376,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 5976765
+        "overallRank": 5969070
       }
     ]
   },
@@ -733,22 +733,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 5941
+        "overallRank": 5908
       },
       {
         "rank": 2,
         "managerName": "Ibrahim Ilmi",
         "teamName": "Absolute Wirtz",
         "entryId": 156976,
-        "totalPoints": 954,
-        "gwPoints": 65,
+        "totalPoints": 953,
+        "gwPoints": 64,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 113165
+        "overallRank": 118850
       },
       {
         "rank": 3,
@@ -763,7 +763,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 158732
+        "overallRank": 159224
       },
       {
         "rank": 4,
@@ -778,22 +778,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 307573
+        "overallRank": 308720
       },
       {
         "rank": 5,
         "managerName": "Mayank Sharma",
         "teamName": "euceladus",
         "entryId": 1443127,
-        "totalPoints": 925,
-        "gwPoints": 70,
+        "totalPoints": 924,
+        "gwPoints": 69,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 4,
-        "overallRank": 363131
+        "overallRank": 377083
       },
       {
         "rank": 6,
@@ -808,7 +808,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 412411
+        "overallRank": 414070
       },
       {
         "rank": 7,
@@ -823,7 +823,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 428480
+        "overallRank": 430254
       },
       {
         "rank": 8,
@@ -838,7 +838,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 3,
-        "overallRank": 477198
+        "overallRank": 479128
       },
       {
         "rank": 9,
@@ -853,7 +853,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 494851
+        "overallRank": 496818
       },
       {
         "rank": 10,
@@ -868,7 +868,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 608049
+        "overallRank": 610440
       },
       {
         "rank": 13,
@@ -883,10 +883,10 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1149411
+        "overallRank": 1152781
       },
       {
-        "rank": 14,
+        "rank": 15,
         "managerName": "Vikramjeet Singh",
         "teamName": "MultaniFC",
         "entryId": 2347093,
@@ -897,8 +897,8 @@
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 2,
-        "overallRank": 1612755
+        "rankChange": 1,
+        "overallRank": 1616417
       },
       {
         "rank": 16,
@@ -913,7 +913,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 1700579
+        "overallRank": 1704101
       },
       {
         "rank": 19,
@@ -928,7 +928,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2400138
+        "overallRank": 2402771
       },
       {
         "rank": 23,
@@ -943,7 +943,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -3,
-        "overallRank": 3482195
+        "overallRank": 3482363
       }
     ],
     "eliminated": [
@@ -1032,11 +1032,11 @@
         "eliminatedGw": 9
       },
       {
-        "rank": 15,
+        "rank": 14,
         "managerName": "Rudra Manoj Joshi",
         "teamName": "Reece's Pieces",
         "entryId": 2276854,
-        "totalPoints": 867,
+        "totalPoints": 872,
         "gwPoints": 29,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1093,14 +1093,14 @@
     "gw": 15,
     "isFirstGw": false,
     "managerCount": 25,
-    "averagePoints": 57.6,
+    "averagePoints": 57.7,
     "aboveAverageCount": 14,
     "leagueLeader": {
       "managerName": "Arka Ghosh",
       "teamName": "BrunoDosTres",
       "entryId": 494423,
       "totalPoints": 1004,
-      "gapToSecond": 50
+      "gapToSecond": 51
     },
     "seasonHigh": {
       "managerName": "Rajat Aggarwal",
@@ -1119,7 +1119,7 @@
       "managerName": "Rudra Manoj Joshi",
       "teamName": "Reece's Pieces",
       "entryId": 2276854,
-      "gwPoints": 23
+      "gwPoints": 28
     },
     "risers": [
       {
@@ -1129,7 +1129,7 @@
         "rank": 5,
         "prevRank": 9,
         "movement": 4,
-        "gwPoints": 70
+        "gwPoints": 69
       },
       {
         "entryId": 1386216,
@@ -1161,15 +1161,6 @@
         "gwPoints": 50
       },
       {
-        "entryId": 2276854,
-        "managerName": "Rudra Manoj Joshi",
-        "teamName": "Reece's Pieces",
-        "rank": 15,
-        "prevRank": 12,
-        "movement": -3,
-        "gwPoints": 23
-      },
-      {
         "entryId": 2089714,
         "managerName": "Manjot Singh",
         "teamName": "YFC Joga Bonito XI",
@@ -1177,6 +1168,15 @@
         "prevRank": 20,
         "movement": -3,
         "gwPoints": 37
+      },
+      {
+        "entryId": 418990,
+        "managerName": "Yash Kapadia",
+        "teamName": "Scouser XI",
+        "rank": 7,
+        "prevRank": 5,
+        "movement": -2,
+        "gwPoints": 62
       }
     ],
     "movementByEntry": {
@@ -1195,8 +1195,8 @@
       "1576706": -1,
       "1595599": 0,
       "2089714": -3,
-      "2276854": -3,
-      "2347093": 2,
+      "2276854": -2,
+      "2347093": 1,
       "3357191": -1,
       "3544319": 1,
       "3717778": 0,
