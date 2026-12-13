@@ -5,7 +5,7 @@
   "teamName": "Not Too Xabi",
   "gwPoints": 38,
   "totalPoints": 821,
-  "overallRank": 2907644,
+  "overallRank": 2907642,
   "activeChip": null,
   "picks": [
     {
@@ -102,7 +102,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "COV (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Calvert-Lewin",
@@ -174,7 +174,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "AVL (H)"
+      "fixtureLabel": null
     },
     {
       "name": "King",
