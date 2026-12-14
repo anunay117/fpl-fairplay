@@ -3,9 +3,9 @@
   "gw": 15,
   "managerName": "Himanshu Rajawat",
   "teamName": "WhatATeam!",
-  "gwPoints": 51,
-  "totalPoints": 909,
-  "overallRank": 616739,
+  "gwPoints": 49,
+  "totalPoints": 907,
+  "overallRank": 646553,
   "activeChip": null,
   "picks": [
     {
@@ -16,8 +16,8 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 1,
-      "rawPoints": 1,
+      "eventPoints": -1,
+      "rawPoints": -1,
       "fixtureLabel": null
     },
     {
