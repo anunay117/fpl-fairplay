@@ -3,9 +3,9 @@
   "gw": 16,
   "managerName": "Arka Ghosh",
   "teamName": "BrunoDosTres",
-  "gwPoints": 63,
-  "totalPoints": 1075,
-  "overallRank": 3540,
+  "gwPoints": 62,
+  "totalPoints": 1074,
+  "overallRank": 3787,
   "activeChip": null,
   "picks": [
     {
@@ -28,8 +28,8 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 1,
-      "rawPoints": 1,
+      "eventPoints": 0,
+      "rawPoints": 0,
       "fixtureLabel": null
     },
     {
@@ -149,7 +149,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 3,
+      "rawPoints": 2,
       "fixtureLabel": null
     },
     {
