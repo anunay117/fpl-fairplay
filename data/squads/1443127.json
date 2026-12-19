@@ -5,7 +5,7 @@
   "teamName": "euceladus",
   "gwPoints": 0,
   "totalPoints": 926,
-  "overallRank": 416195,
+  "overallRank": 429009,
   "activeChip": "wildcard",
   "picks": [
     {
@@ -161,8 +161,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "NEW (H)"
+      "rawPoints": 4,
+      "fixtureLabel": null
     },
     {
       "name": "Williams-Barnett",
@@ -185,8 +185,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "NEW (H)"
+      "rawPoints": 1,
+      "fixtureLabel": null
     }
   ]
 }
