@@ -5,7 +5,7 @@
   "teamName": "FPL AGing",
   "gwPoints": 65,
   "totalPoints": 871,
-  "overallRank": 3223499,
+  "overallRank": 3223496,
   "activeChip": null,
   "picks": [
     {
@@ -18,7 +18,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "LIV (A)"
+      "fixtureLabel": null
     },
     {
       "name": "De Cuyper",
@@ -66,7 +66,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "TOT (H)"
+      "fixtureLabel": null
     },
     {
       "name": "Gibbs-White",
