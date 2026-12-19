@@ -3,9 +3,9 @@
   "gw": 16,
   "managerName": "Vipul Rustagi",
   "teamName": "Champions XI",
-  "gwPoints": 54,
-  "totalPoints": 903,
-  "overallRank": 2194274,
+  "gwPoints": 55,
+  "totalPoints": 904,
+  "overallRank": 2185194,
   "activeChip": null,
   "picks": [
     {
@@ -124,8 +124,8 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 1,
-      "rawPoints": 1,
+      "eventPoints": 2,
+      "rawPoints": 2,
       "fixtureLabel": null
     },
     {
@@ -149,7 +149,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 2,
+      "rawPoints": 3,
       "fixtureLabel": null
     },
     {
