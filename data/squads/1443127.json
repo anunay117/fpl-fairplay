@@ -5,7 +5,7 @@
   "teamName": "euceladus",
   "gwPoints": 0,
   "totalPoints": 926,
-  "overallRank": 475249,
+  "overallRank": 498902,
   "activeChip": "wildcard",
   "picks": [
     {
@@ -185,7 +185,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
+      "rawPoints": -1,
       "fixtureLabel": null
     }
   ]
