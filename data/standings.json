@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:31:14.646Z",
+  "updatedAt": "2026-12-20T14:40:47.574Z",
   "classicLeague": {
     "leagueName": "FPL Fairlplay League 26-27",
     "managers": [
@@ -8,45 +8,45 @@
         "managerName": "Arka Ghosh",
         "teamName": "BrunoDosTres",
         "entryId": 494423,
-        "totalPoints": 1082,
-        "gwPoints": 70,
+        "totalPoints": 1081,
+        "gwPoints": 69,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 3085
+        "overallRank": 3148
       },
       {
         "rank": 2,
         "managerName": "Prince Srivastava",
         "teamName": "Why always me?",
         "entryId": 49714,
-        "totalPoints": 1037,
-        "gwPoints": 77,
+        "totalPoints": 1036,
+        "gwPoints": 76,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 53236
+        "overallRank": 54237
       },
       {
         "rank": 3,
         "managerName": "Ibrahim Ilmi",
         "teamName": "Absolute Wirtz",
         "entryId": 156976,
-        "totalPoints": 1021,
-        "gwPoints": 58,
+        "totalPoints": 1020,
+        "gwPoints": 57,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 112253
+        "overallRank": 114592
       },
       {
         "rank": 4,
@@ -61,59 +61,44 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 5,
-        "overallRank": 286689
+        "overallRank": 282072
       },
       {
         "rank": 5,
         "managerName": "Gurjot Singh",
         "teamName": "Carrick-ter Assassin",
         "entryId": 1595599,
-        "totalPoints": 987,
-        "gwPoints": 64,
+        "totalPoints": 986,
+        "gwPoints": 63,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 3,
-        "overallRank": 384919
+        "overallRank": 386984
       },
       {
         "rank": 6,
         "managerName": "Anunay Gupta",
         "teamName": "Jetha ke Jabaaz",
         "entryId": 296314,
-        "totalPoints": 983,
-        "gwPoints": 39,
+        "totalPoints": 982,
+        "gwPoints": 38,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 427178
+        "overallRank": 434204
       },
       {
         "rank": 7,
         "managerName": "Mayank Sharma",
         "teamName": "euceladus",
         "entryId": 1443127,
-        "totalPoints": 975,
-        "gwPoints": 49,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": -1,
-        "overallRank": 546410
-      },
-      {
-        "rank": 8,
-        "managerName": "Abhinav Verman",
-        "teamName": "Berlin Ballers",
-        "entryId": 3357191,
-        "totalPoints": 973,
+        "totalPoints": 974,
         "gwPoints": 48,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -121,22 +106,37 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 572985
+        "overallRank": 554857
+      },
+      {
+        "rank": 8,
+        "managerName": "Abhinav Verman",
+        "teamName": "Berlin Ballers",
+        "entryId": 3357191,
+        "totalPoints": 972,
+        "gwPoints": 47,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": -1,
+        "overallRank": 581805
       },
       {
         "rank": 9,
         "managerName": "Yash Kapadia",
         "teamName": "Scouser XI",
         "entryId": 418990,
-        "totalPoints": 972,
-        "gwPoints": 44,
+        "totalPoints": 971,
+        "gwPoints": 43,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -4,
-        "overallRank": 597005
+        "overallRank": 606047
       },
       {
         "rank": 10,
@@ -151,59 +151,74 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 616693
+        "overallRank": 609915
       },
       {
         "rank": 11,
         "managerName": "Himanshu Rajawat",
         "teamName": "WhatATeam!",
         "entryId": 5165386,
-        "totalPoints": 959,
-        "gwPoints": 43,
+        "totalPoints": 958,
+        "gwPoints": 42,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 814217
+        "overallRank": 825631
       },
       {
         "rank": 12,
         "managerName": "Rajat Aggarwal",
         "teamName": "Childish Firmino",
         "entryId": 97962,
-        "totalPoints": 953,
-        "gwPoints": 68,
+        "totalPoints": 952,
+        "gwPoints": 67,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 945707
+        "overallRank": 958704
       },
       {
         "rank": 13,
         "managerName": "Divyansh Gupta",
         "teamName": "UnTzolisited Advice",
         "entryId": 888498,
-        "totalPoints": 947,
-        "gwPoints": 54,
+        "totalPoints": 946,
+        "gwPoints": 53,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 1071882
+        "overallRank": 1086080
       },
       {
         "rank": 14,
         "managerName": "Rudra Manoj Joshi",
         "teamName": "Reece's Pieces",
         "entryId": 2276854,
-        "totalPoints": 942,
+        "totalPoints": 941,
+        "gwPoints": 59,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": 0,
+        "overallRank": 1205195
+      },
+      {
+        "rank": 15,
+        "managerName": "Vikramjeet Singh",
+        "teamName": "MultaniFC",
+        "entryId": 2347093,
+        "totalPoints": 928,
         "gwPoints": 60,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -211,29 +226,59 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1189739
-      },
-      {
-        "rank": 15,
-        "managerName": "Vikramjeet Singh",
-        "teamName": "MultaniFC",
-        "entryId": 2347093,
-        "totalPoints": 929,
-        "gwPoints": 61,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": 0,
-        "overallRank": 1547968
+        "overallRank": 1565932
       },
       {
         "rank": 16,
         "managerName": "Ritee Mishra",
         "teamName": "Why always you?",
         "entryId": 3717778,
-        "totalPoints": 913,
+        "totalPoints": 912,
+        "gwPoints": 58,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": 1,
+        "overallRank": 2050470
+      },
+      {
+        "rank": 17,
+        "managerName": "Vivek Agarwal",
+        "teamName": "Gvardiols Of Galaxy",
+        "entryId": 62675,
+        "totalPoints": 910,
+        "gwPoints": 45,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": -1,
+        "overallRank": 2127822
+      },
+      {
+        "rank": 18,
+        "managerName": "Utkarsh Jaiswal",
+        "teamName": "Godspeed Gunners",
+        "entryId": 635681,
+        "totalPoints": 908,
+        "gwPoints": 57,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": 0,
+        "overallRank": 2195493
+      },
+      {
+        "rank": 18,
+        "managerName": "Vipul Rustagi",
+        "teamName": "Champions XI",
+        "entryId": 1172057,
+        "totalPoints": 908,
         "gwPoints": 59,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -241,52 +286,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 2028860
-      },
-      {
-        "rank": 17,
-        "managerName": "Vivek Agarwal",
-        "teamName": "Gvardiols Of Galaxy",
-        "entryId": 62675,
-        "totalPoints": 911,
-        "gwPoints": 46,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": -1,
-        "overallRank": 2105788
-      },
-      {
-        "rank": 18,
-        "managerName": "Utkarsh Jaiswal",
-        "teamName": "Godspeed Gunners",
-        "entryId": 635681,
-        "totalPoints": 909,
-        "gwPoints": 58,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": 0,
-        "overallRank": 2173179
-      },
-      {
-        "rank": 18,
-        "managerName": "Vipul Rustagi",
-        "teamName": "Champions XI",
-        "entryId": 1172057,
-        "totalPoints": 909,
-        "gwPoints": 60,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": 1,
-        "overallRank": 2173179
+        "overallRank": 2195493
       },
       {
         "rank": 20,
@@ -301,7 +301,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 2429166
+        "overallRank": 2417545
       },
       {
         "rank": 21,
@@ -316,7 +316,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2917982
+        "overallRank": 2905415
       },
       {
         "rank": 22,
@@ -331,22 +331,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 3186761
+        "overallRank": 3175009
       },
       {
         "rank": 23,
         "managerName": "Vatsal Choudhary",
         "teamName": "OrderOfDevil's",
         "entryId": 5504060,
-        "totalPoints": 876,
-        "gwPoints": 54,
+        "totalPoints": 875,
+        "gwPoints": 53,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 3379148
+        "overallRank": 3406118
       },
       {
         "rank": 24,
@@ -361,22 +361,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -3,
-        "overallRank": 3686789
+        "overallRank": 3674532
       },
       {
         "rank": 25,
         "managerName": "mohit maheshwari",
         "teamName": "mohit's Team",
         "entryId": 8619081,
-        "totalPoints": 802,
-        "gwPoints": 40,
+        "totalPoints": 801,
+        "gwPoints": 39,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 6178403
+        "overallRank": 6202630
       }
     ]
   },
@@ -725,45 +725,45 @@
         "managerName": "Arka Ghosh",
         "teamName": "BrunoDosTres",
         "entryId": 494423,
-        "totalPoints": 1082,
-        "gwPoints": 70,
+        "totalPoints": 1081,
+        "gwPoints": 69,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 3085
+        "overallRank": 3148
       },
       {
         "rank": 2,
         "managerName": "Prince Srivastava",
         "teamName": "Why always me?",
         "entryId": 49714,
-        "totalPoints": 1037,
-        "gwPoints": 77,
+        "totalPoints": 1036,
+        "gwPoints": 76,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 53236
+        "overallRank": 54237
       },
       {
         "rank": 3,
         "managerName": "Ibrahim Ilmi",
         "teamName": "Absolute Wirtz",
         "entryId": 156976,
-        "totalPoints": 1021,
-        "gwPoints": 58,
+        "totalPoints": 1020,
+        "gwPoints": 57,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 112253
+        "overallRank": 114592
       },
       {
         "rank": 4,
@@ -778,59 +778,44 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 5,
-        "overallRank": 286689
+        "overallRank": 282072
       },
       {
         "rank": 5,
         "managerName": "Gurjot Singh",
         "teamName": "Carrick-ter Assassin",
         "entryId": 1595599,
-        "totalPoints": 987,
-        "gwPoints": 64,
+        "totalPoints": 986,
+        "gwPoints": 63,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 3,
-        "overallRank": 384919
+        "overallRank": 386984
       },
       {
         "rank": 6,
         "managerName": "Anunay Gupta",
         "teamName": "Jetha ke Jabaaz",
         "entryId": 296314,
-        "totalPoints": 983,
-        "gwPoints": 39,
+        "totalPoints": 982,
+        "gwPoints": 38,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 427178
+        "overallRank": 434204
       },
       {
         "rank": 7,
         "managerName": "Mayank Sharma",
         "teamName": "euceladus",
         "entryId": 1443127,
-        "totalPoints": 975,
-        "gwPoints": 49,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": -1,
-        "overallRank": 546410
-      },
-      {
-        "rank": 8,
-        "managerName": "Abhinav Verman",
-        "teamName": "Berlin Ballers",
-        "entryId": 3357191,
-        "totalPoints": 973,
+        "totalPoints": 974,
         "gwPoints": 48,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -838,22 +823,37 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 572985
+        "overallRank": 554857
+      },
+      {
+        "rank": 8,
+        "managerName": "Abhinav Verman",
+        "teamName": "Berlin Ballers",
+        "entryId": 3357191,
+        "totalPoints": 972,
+        "gwPoints": 47,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": -1,
+        "overallRank": 581805
       },
       {
         "rank": 9,
         "managerName": "Yash Kapadia",
         "teamName": "Scouser XI",
         "entryId": 418990,
-        "totalPoints": 972,
-        "gwPoints": 44,
+        "totalPoints": 971,
+        "gwPoints": 43,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -4,
-        "overallRank": 597005
+        "overallRank": 606047
       },
       {
         "rank": 10,
@@ -868,67 +868,67 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 616693
+        "overallRank": 609915
       },
       {
         "rank": 12,
         "managerName": "Rajat Aggarwal",
         "teamName": "Childish Firmino",
         "entryId": 97962,
-        "totalPoints": 953,
-        "gwPoints": 68,
+        "totalPoints": 952,
+        "gwPoints": 67,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 945707
+        "overallRank": 958704
       },
       {
         "rank": 15,
         "managerName": "Vikramjeet Singh",
         "teamName": "MultaniFC",
         "entryId": 2347093,
-        "totalPoints": 929,
-        "gwPoints": 61,
+        "totalPoints": 928,
+        "gwPoints": 60,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1547968
+        "overallRank": 1565932
       },
       {
         "rank": 17,
         "managerName": "Vivek Agarwal",
         "teamName": "Gvardiols Of Galaxy",
         "entryId": 62675,
-        "totalPoints": 911,
-        "gwPoints": 46,
+        "totalPoints": 910,
+        "gwPoints": 45,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2105788
+        "overallRank": 2127822
       },
       {
         "rank": 18,
         "managerName": "Utkarsh Jaiswal",
         "teamName": "Godspeed Gunners",
         "entryId": 635681,
-        "totalPoints": 909,
-        "gwPoints": 58,
+        "totalPoints": 908,
+        "gwPoints": 57,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 2173179
+        "overallRank": 2195493
       }
     ],
     "eliminated": [
@@ -951,7 +951,7 @@
         "managerName": "Himanshu Rajawat",
         "teamName": "WhatATeam!",
         "entryId": 5165386,
-        "totalPoints": 959,
+        "totalPoints": 958,
         "gwPoints": 28,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -965,7 +965,7 @@
         "managerName": "Vipul Rustagi",
         "teamName": "Champions XI",
         "entryId": 1172057,
-        "totalPoints": 909,
+        "totalPoints": 908,
         "gwPoints": 36,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -979,7 +979,7 @@
         "managerName": "Divyansh Gupta",
         "teamName": "UnTzolisited Advice",
         "entryId": 888498,
-        "totalPoints": 947,
+        "totalPoints": 946,
         "gwPoints": 36,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -993,7 +993,7 @@
         "managerName": "Ritee Mishra",
         "teamName": "Why always you?",
         "entryId": 3717778,
-        "totalPoints": 913,
+        "totalPoints": 912,
         "gwPoints": 24,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1021,7 +1021,7 @@
         "managerName": "Vatsal Choudhary",
         "teamName": "OrderOfDevil's",
         "entryId": 5504060,
-        "totalPoints": 876,
+        "totalPoints": 875,
         "gwPoints": 40,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1035,7 +1035,7 @@
         "managerName": "Rudra Manoj Joshi",
         "teamName": "Reece's Pieces",
         "entryId": 2276854,
-        "totalPoints": 942,
+        "totalPoints": 941,
         "gwPoints": 29,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1063,7 +1063,7 @@
         "managerName": "mohit maheshwari",
         "teamName": "mohit's Team",
         "entryId": 8619081,
-        "totalPoints": 802,
+        "totalPoints": 801,
         "gwPoints": 54,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1092,13 +1092,13 @@
     "gw": 16,
     "isFirstGw": false,
     "managerCount": 25,
-    "averagePoints": 57,
+    "averagePoints": 56.2,
     "aboveAverageCount": 13,
     "leagueLeader": {
       "managerName": "Arka Ghosh",
       "teamName": "BrunoDosTres",
       "entryId": 494423,
-      "totalPoints": 1082,
+      "totalPoints": 1081,
       "gapToSecond": 45
     },
     "seasonHigh": {
@@ -1137,7 +1137,7 @@
         "rank": 5,
         "prevRank": 8,
         "movement": 3,
-        "gwPoints": 64
+        "gwPoints": 63
       },
       {
         "entryId": 2089714,
@@ -1157,7 +1157,7 @@
         "rank": 9,
         "prevRank": 5,
         "movement": -4,
-        "gwPoints": 44
+        "gwPoints": 43
       },
       {
         "entryId": 6786553,
@@ -1175,7 +1175,7 @@
         "rank": 6,
         "prevRank": 4,
         "movement": -2,
-        "gwPoints": 39
+        "gwPoints": 38
       }
     ],
     "movementByEntry": {
