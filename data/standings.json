@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:20:52.245Z",
+  "updatedAt": "2026-12-21T21:31:09.622Z",
   "classicLeague": {
     "leagueName": "FPL Fairlplay League 26-27",
     "managers": [
@@ -16,22 +16,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 4741
+        "overallRank": 4781
       },
       {
         "rank": 2,
         "managerName": "Prince Srivastava",
         "teamName": "Why always me?",
         "entryId": 49714,
-        "totalPoints": 1060,
-        "gwPoints": 100,
+        "totalPoints": 1061,
+        "gwPoints": 101,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 64542
+        "overallRank": 61901
       },
       {
         "rank": 3,
@@ -46,7 +46,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 99186
+        "overallRank": 99672
       },
       {
         "rank": 4,
@@ -61,10 +61,25 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 159817
+        "overallRank": 160404
       },
       {
         "rank": 5,
+        "managerName": "Siddharth Purang",
+        "teamName": "Unlucky 11",
+        "entryId": 3544319,
+        "totalPoints": 1020,
+        "gwPoints": 99,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": 4,
+        "overallRank": 322508
+      },
+      {
+        "rank": 6,
         "managerName": "Mayank Sharma",
         "teamName": "euceladus",
         "entryId": 1443127,
@@ -75,23 +90,8 @@
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 1,
-        "overallRank": 324336
-      },
-      {
-        "rank": 6,
-        "managerName": "Siddharth Purang",
-        "teamName": "Unlucky 11",
-        "entryId": 3544319,
-        "totalPoints": 1019,
-        "gwPoints": 98,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": 3,
-        "overallRank": 332305
+        "rankChange": 0,
+        "overallRank": 325313
       },
       {
         "rank": 7,
@@ -106,22 +106,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 449650
+        "overallRank": 450880
       },
       {
         "rank": 8,
         "managerName": "Abhinav Verman",
         "teamName": "Berlin Ballers",
         "entryId": 3357191,
-        "totalPoints": 994,
-        "gwPoints": 69,
+        "totalPoints": 995,
+        "gwPoints": 70,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 662093
+        "overallRank": 666643
       },
       {
         "rank": 9,
@@ -136,7 +136,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -4,
-        "overallRank": 708848
+        "overallRank": 710473
       },
       {
         "rank": 10,
@@ -151,7 +151,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 768755
+        "overallRank": 770473
       },
       {
         "rank": 11,
@@ -166,7 +166,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 866803
+        "overallRank": 868647
       },
       {
         "rank": 12,
@@ -181,7 +181,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 959095
+        "overallRank": 961035
       },
       {
         "rank": 13,
@@ -196,22 +196,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 1230270
+        "overallRank": 1232841
       },
       {
         "rank": 14,
         "managerName": "Rudra Manoj Joshi",
         "teamName": "Reece's Pieces",
         "entryId": 2276854,
-        "totalPoints": 962,
-        "gwPoints": 80,
+        "totalPoints": 963,
+        "gwPoints": 81,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1376341
+        "overallRank": 1358743
       },
       {
         "rank": 15,
@@ -226,22 +226,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1495359
+        "overallRank": 1505064
       },
       {
         "rank": 16,
         "managerName": "Ritee Mishra",
         "teamName": "Why always you?",
         "entryId": 3717778,
-        "totalPoints": 940,
-        "gwPoints": 86,
+        "totalPoints": 941,
+        "gwPoints": 87,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 2029443
+        "overallRank": 2001307
       },
       {
         "rank": 17,
@@ -256,7 +256,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 2137149
+        "overallRank": 2141254
       },
       {
         "rank": 18,
@@ -271,7 +271,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 2303076
+        "overallRank": 2307337
       },
       {
         "rank": 19,
@@ -286,7 +286,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 2370626
+        "overallRank": 2375064
       },
       {
         "rank": 20,
@@ -301,7 +301,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 2839225
+        "overallRank": 2844321
       },
       {
         "rank": 21,
@@ -316,7 +316,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 3259261
+        "overallRank": 3265293
       },
       {
         "rank": 22,
@@ -331,7 +331,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 3555055
+        "overallRank": 3561796
       },
       {
         "rank": 23,
@@ -346,7 +346,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 3558168
+        "overallRank": 3564886
       },
       {
         "rank": 24,
@@ -361,7 +361,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -3,
-        "overallRank": 3778844
+        "overallRank": 3786128
       },
       {
         "rank": 25,
@@ -376,7 +376,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 6360076
+        "overallRank": 6372787
       }
     ]
   },
@@ -733,22 +733,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 4741
+        "overallRank": 4781
       },
       {
         "rank": 2,
         "managerName": "Prince Srivastava",
         "teamName": "Why always me?",
         "entryId": 49714,
-        "totalPoints": 1060,
-        "gwPoints": 100,
+        "totalPoints": 1061,
+        "gwPoints": 101,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 64542
+        "overallRank": 61901
       },
       {
         "rank": 3,
@@ -763,7 +763,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 99186
+        "overallRank": 99672
       },
       {
         "rank": 4,
@@ -778,10 +778,25 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 159817
+        "overallRank": 160404
       },
       {
         "rank": 5,
+        "managerName": "Siddharth Purang",
+        "teamName": "Unlucky 11",
+        "entryId": 3544319,
+        "totalPoints": 1020,
+        "gwPoints": 99,
+        "matchesWon": null,
+        "matchesDrawn": null,
+        "matchesLost": null,
+        "pointsFor": null,
+        "status": "scored",
+        "rankChange": 4,
+        "overallRank": 322508
+      },
+      {
+        "rank": 6,
         "managerName": "Mayank Sharma",
         "teamName": "euceladus",
         "entryId": 1443127,
@@ -792,23 +807,8 @@
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 1,
-        "overallRank": 324336
-      },
-      {
-        "rank": 6,
-        "managerName": "Siddharth Purang",
-        "teamName": "Unlucky 11",
-        "entryId": 3544319,
-        "totalPoints": 1019,
-        "gwPoints": 98,
-        "matchesWon": null,
-        "matchesDrawn": null,
-        "matchesLost": null,
-        "pointsFor": null,
-        "status": "scored",
-        "rankChange": 3,
-        "overallRank": 332305
+        "rankChange": 0,
+        "overallRank": 325313
       },
       {
         "rank": 7,
@@ -823,22 +823,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 449650
+        "overallRank": 450880
       },
       {
         "rank": 8,
         "managerName": "Abhinav Verman",
         "teamName": "Berlin Ballers",
         "entryId": 3357191,
-        "totalPoints": 994,
-        "gwPoints": 69,
+        "totalPoints": 995,
+        "gwPoints": 70,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 662093
+        "overallRank": 666643
       },
       {
         "rank": 9,
@@ -853,7 +853,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -4,
-        "overallRank": 708848
+        "overallRank": 710473
       },
       {
         "rank": 10,
@@ -868,7 +868,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 768755
+        "overallRank": 770473
       },
       {
         "rank": 12,
@@ -883,7 +883,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 959095
+        "overallRank": 961035
       },
       {
         "rank": 15,
@@ -898,7 +898,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1495359
+        "overallRank": 1505064
       },
       {
         "rank": 17,
@@ -913,7 +913,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 2137149
+        "overallRank": 2141254
       },
       {
         "rank": 18,
@@ -928,7 +928,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -2,
-        "overallRank": 2303076
+        "overallRank": 2307337
       }
     ],
     "eliminated": [
@@ -993,7 +993,7 @@
         "managerName": "Ritee Mishra",
         "teamName": "Why always you?",
         "entryId": 3717778,
-        "totalPoints": 940,
+        "totalPoints": 941,
         "gwPoints": 24,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1035,7 +1035,7 @@
         "managerName": "Rudra Manoj Joshi",
         "teamName": "Reece's Pieces",
         "entryId": 2276854,
-        "totalPoints": 962,
+        "totalPoints": 963,
         "gwPoints": 29,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1092,14 +1092,14 @@
     "gw": 16,
     "isFirstGw": false,
     "managerCount": 25,
-    "averagePoints": 81.4,
+    "averagePoints": 81.6,
     "aboveAverageCount": 14,
     "leagueLeader": {
       "managerName": "Arka Ghosh",
       "teamName": "BrunoDosTres",
       "entryId": 494423,
       "totalPoints": 1103,
-      "gapToSecond": 43
+      "gapToSecond": 42
     },
     "seasonHigh": {
       "managerName": "Rajat Aggarwal",
@@ -1112,7 +1112,7 @@
       "managerName": "Prince Srivastava",
       "teamName": "Why always me?",
       "entryId": 49714,
-      "gwPoints": 100
+      "gwPoints": 101
     },
     "bottomScorer": {
       "managerName": "mohit maheshwari",
@@ -1125,10 +1125,10 @@
         "entryId": 3544319,
         "managerName": "Siddharth Purang",
         "teamName": "Unlucky 11",
-        "rank": 6,
+        "rank": 5,
         "prevRank": 9,
-        "movement": 3,
-        "gwPoints": 98
+        "movement": 4,
+        "gwPoints": 99
       },
       {
         "entryId": 2089714,
@@ -1190,14 +1190,14 @@
       "888498": -1,
       "1172057": 0,
       "1386216": 0,
-      "1443127": 1,
+      "1443127": 0,
       "1576706": 1,
       "1595599": 1,
       "2089714": 2,
       "2276854": 0,
       "2347093": 0,
       "3357191": -1,
-      "3544319": 3,
+      "3544319": 4,
       "3717778": 1,
       "5165386": 0,
       "5504060": 2,
