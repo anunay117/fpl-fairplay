@@ -3,9 +3,9 @@
   "gw": 16,
   "managerName": "Ash Kallen",
   "teamName": "Not Too Xabi",
-  "gwPoints": 61,
-  "totalPoints": 896,
-  "overallRank": 3544970,
+  "gwPoints": 62,
+  "totalPoints": 897,
+  "overallRank": 3555055,
   "activeChip": null,
   "picks": [
     {
@@ -76,8 +76,8 @@
       "isCaptain": false,
       "isViceCaptain": true,
       "isStarting": true,
-      "eventPoints": 1,
-      "rawPoints": 1,
+      "eventPoints": 2,
+      "rawPoints": 2,
       "fixtureLabel": null
     },
     {
@@ -161,7 +161,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 9,
+      "rawPoints": 11,
       "fixtureLabel": null
     },
     {
