@@ -3,9 +3,9 @@
   "gw": 17,
   "managerName": "Prince Srivastava",
   "teamName": "Why always me?",
-  "gwPoints": 23,
-  "totalPoints": 1084,
-  "overallRank": 87807,
+  "gwPoints": 24,
+  "totalPoints": 1085,
+  "overallRank": 85606,
   "activeChip": null,
   "picks": [
     {
@@ -136,8 +136,8 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
+      "eventPoints": 1,
+      "rawPoints": 1,
       "fixtureLabel": null
     },
     {
@@ -149,7 +149,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
+      "rawPoints": 1,
       "fixtureLabel": null
     },
     {
