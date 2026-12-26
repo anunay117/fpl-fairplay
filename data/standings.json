@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:31:08.730Z",
+  "updatedAt": "2026-12-26T16:40:54.363Z",
   "classicLeague": {
     "leagueName": "FPL Fairlplay League 26-27",
     "managers": [
@@ -16,7 +16,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 11264
+        "overallRank": 11199
       },
       {
         "rank": 2,
@@ -31,7 +31,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 92419
+        "overallRank": 90760
       },
       {
         "rank": 3,
@@ -46,7 +46,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 143462
+        "overallRank": 143120
       },
       {
         "rank": 4,
@@ -61,22 +61,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 152454
+        "overallRank": 151388
       },
       {
         "rank": 5,
         "managerName": "Mayank Sharma",
         "teamName": "euceladus",
         "entryId": 1443127,
-        "totalPoints": 1054,
-        "gwPoints": 34,
+        "totalPoints": 1053,
+        "gwPoints": 33,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 281556
+        "overallRank": 287669
       },
       {
         "rank": 6,
@@ -91,22 +91,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 299734
+        "overallRank": 297918
       },
       {
         "rank": 7,
         "managerName": "Gurjot Singh",
         "teamName": "Carrick-ter Assassin",
         "entryId": 1595599,
-        "totalPoints": 1041,
-        "gwPoints": 31,
+        "totalPoints": 1040,
+        "gwPoints": 30,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 426831
+        "overallRank": 438657
       },
       {
         "rank": 8,
@@ -121,25 +121,25 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 3,
-        "overallRank": 535920
+        "overallRank": 533440
       },
       {
         "rank": 9,
         "managerName": "Nirbhay Vadera Varma",
         "teamName": "ØhDearGawd",
         "entryId": 1386216,
-        "totalPoints": 1026,
-        "gwPoints": 19,
+        "totalPoints": 1025,
+        "gwPoints": 18,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 650292
+        "overallRank": 666027
       },
       {
-        "rank": 10,
+        "rank": 9,
         "managerName": "Abhinav Verman",
         "teamName": "Berlin Ballers",
         "entryId": 3357191,
@@ -150,8 +150,8 @@
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -1,
-        "overallRank": 668866
+        "rankChange": 0,
+        "overallRank": 666027
       },
       {
         "rank": 11,
@@ -166,7 +166,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 924700
+        "overallRank": 921128
       },
       {
         "rank": 12,
@@ -181,7 +181,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1046000
+        "overallRank": 1042335
       },
       {
         "rank": 13,
@@ -196,22 +196,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 1311386
+        "overallRank": 1309613
       },
       {
         "rank": 14,
         "managerName": "Divyansh Gupta",
         "teamName": "UnTzolisited Advice",
         "entryId": 888498,
-        "totalPoints": 989,
-        "gwPoints": 21,
+        "totalPoints": 988,
+        "gwPoints": 20,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 1459550
+        "overallRank": 1482162
       },
       {
         "rank": 15,
@@ -226,7 +226,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 1540297
+        "overallRank": 1538263
       },
       {
         "rank": 16,
@@ -241,7 +241,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 2084584
+        "overallRank": 2079744
       },
       {
         "rank": 17,
@@ -256,7 +256,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2225167
+        "overallRank": 2220323
       },
       {
         "rank": 18,
@@ -271,7 +271,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2498293
+        "overallRank": 2488637
       },
       {
         "rank": 19,
@@ -286,7 +286,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 2533166
+        "overallRank": 2498006
       },
       {
         "rank": 20,
@@ -301,22 +301,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 3104218
+        "overallRank": 3099111
       },
       {
         "rank": 21,
         "managerName": "Ash Kallen",
         "teamName": "Not Too Xabi",
         "entryId": 8291382,
-        "totalPoints": 934,
-        "gwPoints": 26,
+        "totalPoints": 933,
+        "gwPoints": 25,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 3207383
+        "overallRank": 3237465
       },
       {
         "rank": 22,
@@ -331,7 +331,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 1,
-        "overallRank": 3563305
+        "overallRank": 3558132
       },
       {
         "rank": 23,
@@ -346,22 +346,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -3,
-        "overallRank": 3584379
+        "overallRank": 3579173
       },
       {
         "rank": 24,
         "managerName": "Two To Tangoal",
         "teamName": "Cockroach FPL Party",
         "entryId": 6786553,
-        "totalPoints": 912,
-        "gwPoints": 21,
+        "totalPoints": 911,
+        "gwPoints": 20,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 3990842
+        "overallRank": 4021240
       },
       {
         "rank": 25,
@@ -376,7 +376,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 6280548
+        "overallRank": 6276407
       }
     ]
   },
@@ -733,7 +733,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 11264
+        "overallRank": 11199
       },
       {
         "rank": 2,
@@ -748,7 +748,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 92419
+        "overallRank": 90760
       },
       {
         "rank": 3,
@@ -763,7 +763,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 143462
+        "overallRank": 143120
       },
       {
         "rank": 4,
@@ -778,22 +778,22 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 152454
+        "overallRank": 151388
       },
       {
         "rank": 5,
         "managerName": "Mayank Sharma",
         "teamName": "euceladus",
         "entryId": 1443127,
-        "totalPoints": 1054,
-        "gwPoints": 34,
+        "totalPoints": 1053,
+        "gwPoints": 33,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 281556
+        "overallRank": 287669
       },
       {
         "rank": 6,
@@ -808,40 +808,40 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 299734
+        "overallRank": 297918
       },
       {
         "rank": 7,
         "managerName": "Gurjot Singh",
         "teamName": "Carrick-ter Assassin",
         "entryId": 1595599,
-        "totalPoints": 1041,
-        "gwPoints": 31,
+        "totalPoints": 1040,
+        "gwPoints": 30,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 426831
+        "overallRank": 438657
       },
       {
         "rank": 9,
         "managerName": "Nirbhay Vadera Varma",
         "teamName": "ØhDearGawd",
         "entryId": 1386216,
-        "totalPoints": 1026,
-        "gwPoints": 19,
+        "totalPoints": 1025,
+        "gwPoints": 18,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 650292
+        "overallRank": 666027
       },
       {
-        "rank": 10,
+        "rank": 9,
         "managerName": "Abhinav Verman",
         "teamName": "Berlin Ballers",
         "entryId": 3357191,
@@ -852,8 +852,8 @@
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -1,
-        "overallRank": 668866
+        "rankChange": 0,
+        "overallRank": 666027
       },
       {
         "rank": 12,
@@ -868,7 +868,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 1046000
+        "overallRank": 1042335
       },
       {
         "rank": 13,
@@ -883,7 +883,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 1311386
+        "overallRank": 1309613
       },
       {
         "rank": 16,
@@ -898,7 +898,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 2,
-        "overallRank": 2084584
+        "overallRank": 2079744
       },
       {
         "rank": 18,
@@ -913,7 +913,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2498293
+        "overallRank": 2488637
       }
     ],
     "eliminated": [
@@ -978,7 +978,7 @@
         "managerName": "Divyansh Gupta",
         "teamName": "UnTzolisited Advice",
         "entryId": 888498,
-        "totalPoints": 989,
+        "totalPoints": 988,
         "gwPoints": 36,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1048,7 +1048,7 @@
         "managerName": "Two To Tangoal",
         "teamName": "Cockroach FPL Party",
         "entryId": 6786553,
-        "totalPoints": 912,
+        "totalPoints": 911,
         "gwPoints": 39,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1076,7 +1076,7 @@
         "managerName": "Ash Kallen",
         "teamName": "Not Too Xabi",
         "entryId": 8291382,
-        "totalPoints": 934,
+        "totalPoints": 933,
         "gwPoints": 31,
         "matchesWon": null,
         "matchesDrawn": null,
@@ -1091,8 +1091,8 @@
     "gw": 17,
     "isFirstGw": false,
     "managerCount": 25,
-    "averagePoints": 25.2,
-    "aboveAverageCount": 12,
+    "averagePoints": 24.9,
+    "aboveAverageCount": 13,
     "leagueLeader": {
       "managerName": "Arka Ghosh",
       "teamName": "BrunoDosTres",
@@ -1165,16 +1165,16 @@
         "rank": 9,
         "prevRank": 8,
         "movement": -1,
-        "gwPoints": 19
+        "gwPoints": 18
       },
       {
-        "entryId": 3357191,
-        "managerName": "Abhinav Verman",
-        "teamName": "Berlin Ballers",
-        "rank": 10,
-        "prevRank": 9,
+        "entryId": 418990,
+        "managerName": "Yash Kapadia",
+        "teamName": "Scouser XI",
+        "rank": 11,
+        "prevRank": 10,
         "movement": -1,
-        "gwPoints": 30
+        "gwPoints": 19
       }
     ],
     "movementByEntry": {
@@ -1195,7 +1195,7 @@
       "2089714": -3,
       "2276854": -1,
       "2347093": 2,
-      "3357191": -1,
+      "3357191": 0,
       "3544319": 0,
       "3717778": -1,
       "5165386": 3,
