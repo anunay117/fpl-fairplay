@@ -3,9 +3,9 @@
   "gw": 18,
   "managerName": "Prince Srivastava",
   "teamName": "Why always me?",
-  "gwPoints": 16,
-  "totalPoints": 1136,
-  "overallRank": 74173,
+  "gwPoints": 21,
+  "totalPoints": 1141,
+  "overallRank": 56101,
   "activeChip": null,
   "picks": [
     {
@@ -52,8 +52,8 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 10,
-      "rawPoints": 10,
+      "eventPoints": 8,
+      "rawPoints": 8,
       "fixtureLabel": null
     },
     {
@@ -124,9 +124,9 @@
       "isCaptain": false,
       "isViceCaptain": true,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 1,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Calvert-Lewin",

@@ -3,9 +3,9 @@
   "gw": 18,
   "managerName": "Siddharth Purang",
   "teamName": "Unlucky 11",
-  "gwPoints": 10,
-  "totalPoints": 1098,
-  "overallRank": 312682,
+  "gwPoints": 11,
+  "totalPoints": 1099,
+  "overallRank": 322772,
   "activeChip": "freehit",
   "picks": [
     {
@@ -54,7 +54,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "fixtureLabel": null
     },
     {
       "name": "B.Fernandes",
@@ -124,9 +124,9 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 1,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Calvert-Lewin",
@@ -161,7 +161,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 8,
+      "rawPoints": 7,
       "fixtureLabel": null
     },
     {

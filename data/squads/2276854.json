@@ -3,9 +3,9 @@
   "gw": 18,
   "managerName": "Rudra Manoj Joshi",
   "teamName": "Reece's Pieces",
-  "gwPoints": 8,
-  "totalPoints": 1034,
-  "overallRank": 1490156,
+  "gwPoints": 10,
+  "totalPoints": 1036,
+  "overallRank": 1487356,
   "activeChip": null,
   "picks": [
     {
@@ -112,9 +112,9 @@
       "isCaptain": true,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 2,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Thiago",

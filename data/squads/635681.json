@@ -5,7 +5,7 @@
   "teamName": "Godspeed Gunners",
   "gwPoints": 6,
   "totalPoints": 1013,
-  "overallRank": 2112058,
+  "overallRank": 2112394,
   "activeChip": null,
   "picks": [
     {
@@ -54,7 +54,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Groß",
@@ -112,9 +112,9 @@
       "isCaptain": true,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 2,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Havertz",

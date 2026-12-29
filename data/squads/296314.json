@@ -3,9 +3,9 @@
   "gw": 18,
   "managerName": "Anunay Gupta",
   "teamName": "Jetha ke Jabaaz",
-  "gwPoints": 2,
-  "totalPoints": 1107,
-  "overallRank": 229469,
+  "gwPoints": 3,
+  "totalPoints": 1108,
+  "overallRank": 237773,
   "activeChip": "freehit",
   "picks": [
     {
@@ -124,9 +124,9 @@
       "isCaptain": false,
       "isViceCaptain": true,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 1,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Thiago",

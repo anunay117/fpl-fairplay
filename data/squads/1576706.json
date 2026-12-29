@@ -3,9 +3,9 @@
   "gw": 18,
   "managerName": "Awanish Gaurav",
   "teamName": "FPL AGing",
-  "gwPoints": 15,
-  "totalPoints": 962,
-  "overallRank": 3864586,
+  "gwPoints": 17,
+  "totalPoints": 964,
+  "overallRank": 3863471,
   "activeChip": "bboost",
   "picks": [
     {
@@ -112,9 +112,9 @@
       "isCaptain": true,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 2,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Calvert-Lewin",

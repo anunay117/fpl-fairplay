@@ -3,9 +3,9 @@
   "gw": 18,
   "managerName": "Manjot Singh",
   "teamName": "YFC Joga Bonito XI",
-  "gwPoints": 21,
-  "totalPoints": 985,
-  "overallRank": 3075981,
+  "gwPoints": 18,
+  "totalPoints": 982,
+  "overallRank": 3160986,
   "activeChip": "bboost",
   "picks": [
     {
@@ -136,9 +136,9 @@
       "isCaptain": false,
       "isViceCaptain": true,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 1,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "A.Becker",

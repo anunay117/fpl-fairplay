@@ -3,9 +3,9 @@
   "gw": 18,
   "managerName": "Arka Ghosh",
   "teamName": "BrunoDosTres",
-  "gwPoints": 10,
-  "totalPoints": 1176,
-  "overallRank": 7210,
+  "gwPoints": 11,
+  "totalPoints": 1177,
+  "overallRank": 7757,
   "activeChip": "freehit",
   "picks": [
     {
@@ -112,9 +112,9 @@
       "isCaptain": false,
       "isViceCaptain": true,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 1,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Thiago",

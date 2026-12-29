@@ -5,7 +5,7 @@
   "teamName": "MultaniFC",
   "gwPoints": 3,
   "totalPoints": 1037,
-  "overallRank": 1421104,
+  "overallRank": 1422199,
   "activeChip": "3xc",
   "picks": [
     {
@@ -124,9 +124,9 @@
       "isCaptain": true,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 3,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Isak",

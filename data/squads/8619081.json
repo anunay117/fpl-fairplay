@@ -3,9 +3,9 @@
   "gw": 18,
   "managerName": "mohit maheshwari",
   "teamName": "mohit's Team",
-  "gwPoints": 6,
-  "totalPoints": 887,
-  "overallRank": 6379775,
+  "gwPoints": 8,
+  "totalPoints": 889,
+  "overallRank": 6381129,
   "activeChip": null,
   "picks": [
     {
@@ -136,9 +136,9 @@
       "isCaptain": true,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "eventPoints": 2,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Petrović",
@@ -161,8 +161,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (A)"
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Iwobi",
