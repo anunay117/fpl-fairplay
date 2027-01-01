@@ -5,7 +5,7 @@
   "teamName": "Scouser XI",
   "gwPoints": 0,
   "totalPoints": 1138,
-  "overallRank": 563633,
+  "overallRank": 581737,
   "activeChip": "freehit",
   "picks": [
     {
@@ -149,8 +149,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (H)"
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Hume",
@@ -173,8 +173,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (H)"
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Gomez",

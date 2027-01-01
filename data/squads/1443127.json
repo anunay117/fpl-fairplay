@@ -3,9 +3,9 @@
   "gw": 19,
   "managerName": "Mayank Sharma",
   "teamName": "euceladus",
-  "gwPoints": 0,
-  "totalPoints": 1152,
-  "overallRank": 389768,
+  "gwPoints": 1,
+  "totalPoints": 1153,
+  "overallRank": 393745,
   "activeChip": "freehit",
   "picks": [
     {
@@ -112,9 +112,9 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (H)"
+      "eventPoints": 1,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "Thiago",
@@ -149,8 +149,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (H)"
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "J.Timber",
@@ -173,8 +173,8 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (H)"
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "O.Dango",

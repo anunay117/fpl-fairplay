@@ -3,9 +3,9 @@
   "gw": 19,
   "managerName": "Vipul Rustagi",
   "teamName": "Champions XI",
-  "gwPoints": 0,
-  "totalPoints": 1101,
-  "overallRank": 1218800,
+  "gwPoints": 1,
+  "totalPoints": 1102,
+  "overallRank": 1223896,
   "activeChip": "freehit",
   "picks": [
     {
@@ -28,9 +28,9 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
-      "fixtureLabel": "EVE (H)"
+      "eventPoints": 1,
+      "rawPoints": 1,
+      "fixtureLabel": null
     },
     {
       "name": "White",
