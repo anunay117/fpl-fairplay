@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:09:13.083Z",
+  "updatedAt": "2027-01-01T20:01:20.223Z",
   "classicLeague": {
     "leagueName": "FPL Fairlplay League 26-27",
     "managers": [
@@ -9,14 +9,14 @@
         "teamName": "BrunoDosTres",
         "entryId": 494423,
         "totalPoints": 1254,
-        "gwPoints": 88,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 3723
+        "overallRank": 3662
       },
       {
         "rank": 2,
@@ -24,14 +24,14 @@
         "teamName": "Absolute Wirtz",
         "entryId": 156976,
         "totalPoints": 1210,
-        "gwPoints": 84,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 48556
+        "overallRank": 47949
       },
       {
         "rank": 3,
@@ -39,14 +39,14 @@
         "teamName": "Why always me?",
         "entryId": 49714,
         "totalPoints": 1195,
-        "gwPoints": 75,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 93037
+        "overallRank": 92217
       },
       {
         "rank": 4,
@@ -54,14 +54,14 @@
         "teamName": "Jetha ke Jabaaz",
         "entryId": 296314,
         "totalPoints": 1174,
-        "gwPoints": 69,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 199961
+        "overallRank": 198967
       },
       {
         "rank": 5,
@@ -69,14 +69,14 @@
         "teamName": "Unlucky 11",
         "entryId": 3544319,
         "totalPoints": 1170,
-        "gwPoints": 82,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 228895
+        "overallRank": 227818
       },
       {
         "rank": 6,
@@ -84,14 +84,14 @@
         "teamName": "ØhDearGawd",
         "entryId": 1386216,
         "totalPoints": 1157,
-        "gwPoints": 81,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 2,
-        "overallRank": 341235
+        "rankChange": 0,
+        "overallRank": 339730
       },
       {
         "rank": 7,
@@ -99,14 +99,14 @@
         "teamName": "euceladus",
         "entryId": 1443127,
         "totalPoints": 1152,
-        "gwPoints": 73,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -1,
-        "overallRank": 392819
+        "rankChange": 0,
+        "overallRank": 389768
       },
       {
         "rank": 8,
@@ -114,14 +114,14 @@
         "teamName": "Scouser XI",
         "entryId": 418990,
         "totalPoints": 1138,
-        "gwPoints": 60,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -1,
-        "overallRank": 569587
+        "rankChange": 0,
+        "overallRank": 563633
       },
       {
         "rank": 9,
@@ -129,14 +129,14 @@
         "teamName": "Carrick-ter Assassin",
         "entryId": 1595599,
         "totalPoints": 1130,
-        "gwPoints": 65,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 682891
+        "overallRank": 679611
       },
       {
         "rank": 10,
@@ -144,14 +144,14 @@
         "teamName": "Childish Firmino",
         "entryId": 97962,
         "totalPoints": 1118,
-        "gwPoints": 74,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 1,
-        "overallRank": 891700
+        "rankChange": 0,
+        "overallRank": 884717
       },
       {
         "rank": 11,
@@ -159,14 +159,14 @@
         "teamName": "MultaniFC",
         "entryId": 2347093,
         "totalPoints": 1113,
-        "gwPoints": 79,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 2,
-        "overallRank": 981909
+        "rankChange": 0,
+        "overallRank": 972973
       },
       {
         "rank": 12,
@@ -174,14 +174,14 @@
         "teamName": "Reece's Pieces",
         "entryId": 2276854,
         "totalPoints": 1103,
-        "gwPoints": 77,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 3,
-        "overallRank": 1176825
+        "rankChange": 0,
+        "overallRank": 1172834
       },
       {
         "rank": 13,
@@ -189,14 +189,14 @@
         "teamName": "Berlin Ballers",
         "entryId": 3357191,
         "totalPoints": 1103,
-        "gwPoints": 54,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -3,
-        "overallRank": 1181382
+        "rankChange": 0,
+        "overallRank": 1175770
       },
       {
         "rank": 14,
@@ -204,14 +204,14 @@
         "teamName": "Champions XI",
         "entryId": 1172057,
         "totalPoints": 1101,
-        "gwPoints": 94,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 2,
-        "overallRank": 1229261
+        "rankChange": 0,
+        "overallRank": 1218800
       },
       {
         "rank": 15,
@@ -219,14 +219,14 @@
         "teamName": "WhatATeam!",
         "entryId": 5165386,
         "totalPoints": 1099,
-        "gwPoints": 56,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -3,
-        "overallRank": 1263148
+        "rankChange": 0,
+        "overallRank": 1256239
       },
       {
         "rank": 16,
@@ -234,14 +234,14 @@
         "teamName": "UnTzolisited Advice",
         "entryId": 888498,
         "totalPoints": 1098,
-        "gwPoints": 67,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -2,
-        "overallRank": 1288655
+        "rankChange": 0,
+        "overallRank": 1280657
       },
       {
         "rank": 17,
@@ -249,14 +249,14 @@
         "teamName": "Why always you?",
         "entryId": 3717778,
         "totalPoints": 1095,
-        "gwPoints": 89,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 1,
-        "overallRank": 1354180
+        "rankChange": 0,
+        "overallRank": 1347004
       },
       {
         "rank": 18,
@@ -264,14 +264,14 @@
         "teamName": "Godspeed Gunners",
         "entryId": 635681,
         "totalPoints": 1069,
-        "gwPoints": 62,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -1,
-        "overallRank": 2037354
+        "rankChange": 0,
+        "overallRank": 2028820
       },
       {
         "rank": 19,
@@ -279,14 +279,14 @@
         "teamName": "Gvardiols Of Galaxy",
         "entryId": 62675,
         "totalPoints": 1066,
-        "gwPoints": 68,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 2123059
+        "overallRank": 2109313
       },
       {
         "rank": 20,
@@ -294,14 +294,14 @@
         "teamName": "Not Too Xabi",
         "entryId": 8291382,
         "totalPoints": 1052,
-        "gwPoints": 83,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 1,
-        "overallRank": 2535091
+        "rankChange": 0,
+        "overallRank": 2523337
       },
       {
         "rank": 21,
@@ -309,14 +309,14 @@
         "teamName": "Cockroach FPL Party",
         "entryId": 6786553,
         "totalPoints": 1048,
-        "gwPoints": 95,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 2,
-        "overallRank": 2667471
+        "rankChange": 0,
+        "overallRank": 2658020
       },
       {
         "rank": 22,
@@ -324,14 +324,14 @@
         "teamName": "YFC Joga Bonito XI",
         "entryId": 2089714,
         "totalPoints": 1047,
-        "gwPoints": 83,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 2711280
+        "overallRank": 2700410
       },
       {
         "rank": 23,
@@ -339,14 +339,14 @@
         "teamName": "FPL AGing",
         "entryId": 1576706,
         "totalPoints": 1038,
-        "gwPoints": 91,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 1,
-        "overallRank": 2991317
+        "rankChange": 0,
+        "overallRank": 2977555
       },
       {
         "rank": 24,
@@ -354,14 +354,14 @@
         "teamName": "OrderOfDevil's",
         "entryId": 5504060,
         "totalPoints": 1029,
-        "gwPoints": 59,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -4,
-        "overallRank": 3274904
+        "rankChange": 0,
+        "overallRank": 3262945
       },
       {
         "rank": 25,
@@ -369,14 +369,14 @@
         "teamName": "mohit's Team",
         "entryId": 8619081,
         "totalPoints": 941,
-        "gwPoints": 60,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 6203990
+        "overallRank": 6196832
       }
     ]
   },
@@ -717,8 +717,8 @@
   "lastManStanding": {
     "status": "in_progress",
     "startGw": 5,
-    "currentGw": 18,
-    "liveGw": null,
+    "currentGw": 19,
+    "liveGw": 19,
     "survivors": [
       {
         "rank": 1,
@@ -726,14 +726,14 @@
         "teamName": "BrunoDosTres",
         "entryId": 494423,
         "totalPoints": 1254,
-        "gwPoints": 88,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 3723
+        "overallRank": 3662
       },
       {
         "rank": 2,
@@ -741,14 +741,14 @@
         "teamName": "Absolute Wirtz",
         "entryId": 156976,
         "totalPoints": 1210,
-        "gwPoints": 84,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 48556
+        "overallRank": 47949
       },
       {
         "rank": 3,
@@ -756,14 +756,14 @@
         "teamName": "Why always me?",
         "entryId": 49714,
         "totalPoints": 1195,
-        "gwPoints": 75,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 93037
+        "overallRank": 92217
       },
       {
         "rank": 4,
@@ -771,14 +771,14 @@
         "teamName": "Jetha ke Jabaaz",
         "entryId": 296314,
         "totalPoints": 1174,
-        "gwPoints": 69,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 199961
+        "overallRank": 198967
       },
       {
         "rank": 5,
@@ -786,14 +786,14 @@
         "teamName": "Unlucky 11",
         "entryId": 3544319,
         "totalPoints": 1170,
-        "gwPoints": 82,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 228895
+        "overallRank": 227818
       },
       {
         "rank": 6,
@@ -801,14 +801,14 @@
         "teamName": "ØhDearGawd",
         "entryId": 1386216,
         "totalPoints": 1157,
-        "gwPoints": 81,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 2,
-        "overallRank": 341235
+        "rankChange": 0,
+        "overallRank": 339730
       },
       {
         "rank": 7,
@@ -816,14 +816,14 @@
         "teamName": "euceladus",
         "entryId": 1443127,
         "totalPoints": 1152,
-        "gwPoints": 73,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": -1,
-        "overallRank": 392819
+        "rankChange": 0,
+        "overallRank": 389768
       },
       {
         "rank": 9,
@@ -831,14 +831,14 @@
         "teamName": "Carrick-ter Assassin",
         "entryId": 1595599,
         "totalPoints": 1130,
-        "gwPoints": 65,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 682891
+        "overallRank": 679611
       },
       {
         "rank": 10,
@@ -846,14 +846,14 @@
         "teamName": "Childish Firmino",
         "entryId": 97962,
         "totalPoints": 1118,
-        "gwPoints": 74,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 1,
-        "overallRank": 891700
+        "rankChange": 0,
+        "overallRank": 884717
       },
       {
         "rank": 11,
@@ -861,14 +861,14 @@
         "teamName": "MultaniFC",
         "entryId": 2347093,
         "totalPoints": 1113,
-        "gwPoints": 79,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
-        "rankChange": 2,
-        "overallRank": 981909
+        "rankChange": 0,
+        "overallRank": 972973
       },
       {
         "rank": 19,
@@ -876,14 +876,14 @@
         "teamName": "Gvardiols Of Galaxy",
         "entryId": 62675,
         "totalPoints": 1066,
-        "gwPoints": 68,
+        "gwPoints": 0,
         "matchesWon": null,
         "matchesDrawn": null,
         "matchesLost": null,
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 2123059
+        "overallRank": 2109313
       }
     ],
     "eliminated": [
@@ -1086,11 +1086,11 @@
     ]
   },
   "gwSummary": {
-    "gw": 18,
+    "gw": 19,
     "isFirstGw": false,
     "managerCount": 25,
-    "averagePoints": 74.7,
-    "aboveAverageCount": 13,
+    "averagePoints": 0,
+    "aboveAverageCount": 0,
     "leagueLeader": {
       "managerName": "Arka Ghosh",
       "teamName": "BrunoDosTres",
@@ -1106,100 +1106,44 @@
       "gw": 2
     },
     "topScorer": {
-      "managerName": "Two To Tangoal",
-      "teamName": "Cockroach FPL Party",
-      "entryId": 6786553,
-      "gwPoints": 95
+      "managerName": "Arka Ghosh",
+      "teamName": "BrunoDosTres",
+      "entryId": 494423,
+      "gwPoints": 0
     },
     "bottomScorer": {
-      "managerName": "Abhinav Verman",
-      "teamName": "Berlin Ballers",
-      "entryId": 3357191,
-      "gwPoints": 54
+      "managerName": "Arka Ghosh",
+      "teamName": "BrunoDosTres",
+      "entryId": 494423,
+      "gwPoints": 0
     },
-    "risers": [
-      {
-        "entryId": 2276854,
-        "managerName": "Rudra Manoj Joshi",
-        "teamName": "Reece's Pieces",
-        "rank": 12,
-        "prevRank": 15,
-        "movement": 3,
-        "gwPoints": 77
-      },
-      {
-        "entryId": 1386216,
-        "managerName": "Nirbhay Vadera Varma",
-        "teamName": "ØhDearGawd",
-        "rank": 6,
-        "prevRank": 8,
-        "movement": 2,
-        "gwPoints": 81
-      },
-      {
-        "entryId": 2347093,
-        "managerName": "Vikramjeet Singh",
-        "teamName": "MultaniFC",
-        "rank": 11,
-        "prevRank": 13,
-        "movement": 2,
-        "gwPoints": 79
-      }
-    ],
-    "fallers": [
-      {
-        "entryId": 5504060,
-        "managerName": "Vatsal Choudhary",
-        "teamName": "OrderOfDevil's",
-        "rank": 24,
-        "prevRank": 20,
-        "movement": -4,
-        "gwPoints": 59
-      },
-      {
-        "entryId": 3357191,
-        "managerName": "Abhinav Verman",
-        "teamName": "Berlin Ballers",
-        "rank": 13,
-        "prevRank": 10,
-        "movement": -3,
-        "gwPoints": 54
-      },
-      {
-        "entryId": 5165386,
-        "managerName": "Himanshu Rajawat",
-        "teamName": "WhatATeam!",
-        "rank": 15,
-        "prevRank": 12,
-        "movement": -3,
-        "gwPoints": 56
-      }
-    ],
+    "risers": [],
+    "fallers": [],
     "movementByEntry": {
       "49714": 0,
       "62675": 0,
-      "97962": 1,
+      "97962": 0,
       "156976": 0,
       "296314": 0,
-      "418990": -1,
+      "418990": 0,
       "494423": 0,
-      "635681": -1,
-      "888498": -2,
-      "1172057": 2,
-      "1386216": 2,
-      "1443127": -1,
-      "1576706": 1,
+      "635681": 0,
+      "888498": 0,
+      "1172057": 0,
+      "1386216": 0,
+      "1443127": 0,
+      "1576706": 0,
       "1595599": 0,
       "2089714": 0,
-      "2276854": 3,
-      "2347093": 2,
-      "3357191": -3,
+      "2276854": 0,
+      "2347093": 0,
+      "3357191": 0,
       "3544319": 0,
-      "3717778": 1,
-      "5165386": -3,
-      "5504060": -4,
-      "6786553": 2,
-      "8291382": 1,
+      "3717778": 0,
+      "5165386": 0,
+      "5504060": 0,
+      "6786553": 0,
+      "8291382": 0,
       "8619081": 0
     }
   },
@@ -2056,6 +2000,171 @@
           "points": 430
         }
       ]
+    },
+    {
+      "monthKey": "2027-01",
+      "label": "January 2027",
+      "gws": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "status": "in_progress",
+      "leaderboard": [
+        {
+          "entryId": 494423,
+          "managerName": "Arka Ghosh",
+          "teamName": "BrunoDosTres",
+          "points": 0
+        },
+        {
+          "entryId": 156976,
+          "managerName": "Ibrahim Ilmi",
+          "teamName": "Absolute Wirtz",
+          "points": 0
+        },
+        {
+          "entryId": 49714,
+          "managerName": "Prince Srivastava",
+          "teamName": "Why always me?",
+          "points": 0
+        },
+        {
+          "entryId": 296314,
+          "managerName": "Anunay Gupta",
+          "teamName": "Jetha ke Jabaaz",
+          "points": 0
+        },
+        {
+          "entryId": 3544319,
+          "managerName": "Siddharth Purang",
+          "teamName": "Unlucky 11",
+          "points": 0
+        },
+        {
+          "entryId": 1386216,
+          "managerName": "Nirbhay Vadera Varma",
+          "teamName": "ØhDearGawd",
+          "points": 0
+        },
+        {
+          "entryId": 1443127,
+          "managerName": "Mayank Sharma",
+          "teamName": "euceladus",
+          "points": 0
+        },
+        {
+          "entryId": 418990,
+          "managerName": "Yash Kapadia",
+          "teamName": "Scouser XI",
+          "points": 0
+        },
+        {
+          "entryId": 1595599,
+          "managerName": "Gurjot Singh",
+          "teamName": "Carrick-ter Assassin",
+          "points": 0
+        },
+        {
+          "entryId": 97962,
+          "managerName": "Rajat Aggarwal",
+          "teamName": "Childish Firmino",
+          "points": 0
+        },
+        {
+          "entryId": 2347093,
+          "managerName": "Vikramjeet Singh",
+          "teamName": "MultaniFC",
+          "points": 0
+        },
+        {
+          "entryId": 2276854,
+          "managerName": "Rudra Manoj Joshi",
+          "teamName": "Reece's Pieces",
+          "points": 0
+        },
+        {
+          "entryId": 3357191,
+          "managerName": "Abhinav Verman",
+          "teamName": "Berlin Ballers",
+          "points": 0
+        },
+        {
+          "entryId": 1172057,
+          "managerName": "Vipul Rustagi",
+          "teamName": "Champions XI",
+          "points": 0
+        },
+        {
+          "entryId": 5165386,
+          "managerName": "Himanshu Rajawat",
+          "teamName": "WhatATeam!",
+          "points": 0
+        },
+        {
+          "entryId": 888498,
+          "managerName": "Divyansh Gupta",
+          "teamName": "UnTzolisited Advice",
+          "points": 0
+        },
+        {
+          "entryId": 3717778,
+          "managerName": "Ritee Mishra",
+          "teamName": "Why always you?",
+          "points": 0
+        },
+        {
+          "entryId": 635681,
+          "managerName": "Utkarsh Jaiswal",
+          "teamName": "Godspeed Gunners",
+          "points": 0
+        },
+        {
+          "entryId": 62675,
+          "managerName": "Vivek Agarwal",
+          "teamName": "Gvardiols Of Galaxy",
+          "points": 0
+        },
+        {
+          "entryId": 8291382,
+          "managerName": "Ash Kallen",
+          "teamName": "Not Too Xabi",
+          "points": 0
+        },
+        {
+          "entryId": 6786553,
+          "managerName": "Two To Tangoal",
+          "teamName": "Cockroach FPL Party",
+          "points": 0
+        },
+        {
+          "entryId": 2089714,
+          "managerName": "Manjot Singh",
+          "teamName": "YFC Joga Bonito XI",
+          "points": 0
+        },
+        {
+          "entryId": 1576706,
+          "managerName": "Awanish Gaurav",
+          "teamName": "FPL AGing",
+          "points": 0
+        },
+        {
+          "entryId": 5504060,
+          "managerName": "Vatsal Choudhary",
+          "teamName": "OrderOfDevil's",
+          "points": 0
+        },
+        {
+          "entryId": 8619081,
+          "managerName": "mohit maheshwari",
+          "teamName": "mohit's Team",
+          "points": 0
+        }
+      ],
+      "winners": []
     }
   ]
 }
