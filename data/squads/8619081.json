@@ -3,9 +3,9 @@
   "gw": 19,
   "managerName": "mohit maheshwari",
   "teamName": "mohit's Team",
-  "gwPoints": 2,
-  "totalPoints": 943,
-  "overallRank": 6456267,
+  "gwPoints": 1,
+  "totalPoints": 942,
+  "overallRank": 6452591,
   "activeChip": null,
   "picks": [
     {
@@ -52,8 +52,8 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 1,
-      "rawPoints": 1,
+      "eventPoints": 0,
+      "rawPoints": 0,
       "fixtureLabel": null
     },
     {
@@ -161,7 +161,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 10,
+      "rawPoints": 6,
       "fixtureLabel": null
     },
     {
