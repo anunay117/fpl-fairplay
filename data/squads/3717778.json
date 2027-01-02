@@ -5,7 +5,7 @@
   "teamName": "Why always you?",
   "gwPoints": 70,
   "totalPoints": 1165,
-  "overallRank": 983248,
+  "overallRank": 983247,
   "activeChip": "3xc",
   "picks": [
     {
@@ -138,7 +138,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "AVL (H)"
+      "fixtureLabel": null
     },
     {
       "name": "Tzolakis",
@@ -174,7 +174,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "AVL (H)"
+      "fixtureLabel": null
     },
     {
       "name": "Bogle",

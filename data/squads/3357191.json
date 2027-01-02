@@ -5,7 +5,7 @@
   "teamName": "Berlin Ballers",
   "gwPoints": 76,
   "totalPoints": 1179,
-  "overallRank": 758093,
+  "overallRank": 758092,
   "activeChip": null,
   "picks": [
     {
@@ -66,7 +66,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "BOU (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Wirtz",
@@ -162,7 +162,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "AVL (H)"
+      "fixtureLabel": null
     },
     {
       "name": "Bogle",

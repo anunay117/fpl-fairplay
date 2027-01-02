@@ -5,7 +5,7 @@
   "teamName": "Godspeed Gunners",
   "gwPoints": 36,
   "totalPoints": 1105,
-  "overallRank": 2387426,
+  "overallRank": 2387422,
   "activeChip": null,
   "picks": [
     {
@@ -30,7 +30,7 @@
       "isStarting": true,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "AVL (H)"
+      "fixtureLabel": null
     },
     {
       "name": "De Cuyper",
@@ -162,7 +162,7 @@
       "isStarting": false,
       "eventPoints": 0,
       "rawPoints": 0,
-      "fixtureLabel": "BOU (A)"
+      "fixtureLabel": null
     },
     {
       "name": "Gvardiol",
