@@ -3,9 +3,9 @@
   "gw": 19,
   "managerName": "Yash Kapadia",
   "teamName": "Scouser XI",
-  "gwPoints": 19,
-  "totalPoints": 1157,
-  "overallRank": 643588,
+  "gwPoints": 28,
+  "totalPoints": 1166,
+  "overallRank": 577917,
   "activeChip": "freehit",
   "picks": [
     {
@@ -124,8 +124,8 @@
       "isCaptain": false,
       "isViceCaptain": false,
       "isStarting": true,
-      "eventPoints": 0,
-      "rawPoints": 0,
+      "eventPoints": 1,
+      "rawPoints": 1,
       "fixtureLabel": null
     },
     {
@@ -161,7 +161,7 @@
       "isViceCaptain": false,
       "isStarting": false,
       "eventPoints": 0,
-      "rawPoints": 0,
+      "rawPoints": 1,
       "fixtureLabel": null
     },
     {
