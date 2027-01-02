@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:40:45.088Z",
+  "updatedAt": "2027-01-02T14:50:48.229Z",
   "classicLeague": {
     "leagueName": "FPL Fairlplay League 26-27",
     "managers": [
@@ -286,7 +286,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2101401
+        "overallRank": 2101400
       },
       {
         "rank": 20,
@@ -301,7 +301,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2384972
+        "overallRank": 2384971
       },
       {
         "rank": 21,
@@ -361,7 +361,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 3094017
+        "overallRank": 3094016
       },
       {
         "rank": 25,
@@ -376,7 +376,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": 0,
-        "overallRank": 6431941
+        "overallRank": 6431937
       }
     ]
   },
@@ -883,7 +883,7 @@
         "pointsFor": null,
         "status": "scored",
         "rankChange": -1,
-        "overallRank": 2384972
+        "overallRank": 2384971
       }
     ],
     "eliminated": [
